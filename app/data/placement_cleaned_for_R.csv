@@ -1,0 +1,916 @@
+Student_ID,Student_Name,CTC_LPA,Job_Domain,Job_Location,Offer_Status,Sentiment_Label,Emotion_Tag
+STU1712,Ashley Green,7.45,Data Science,Chennai,Not Offered,Positive,Disappointed
+STU1448,Harry Reyes,6.76,Devops,Delhi,Offered,Negative,Nervous
+STU1739,Becky Rodgers,4.39,Ai/Ml,Hyderabad,Pending,Negative,Nervous
+STU1941,Dr. Maria White,3.06,Ai/Ml,Remote,Pending,Neutral,Excited
+STU1896,John Ocononr,7.05,Networking,Hyderabad,Offered,Positive,Unknown
+STU1887,Lisa White,6.03,Data Science,Remote,Pending,Positive,Nervous
+STU1316,Jason Spencer,3.76,Testing,Pune,Pending,Positive,Disappointed
+STU1809,Kristnia Adkins,7.9,Business Analyst,Bangalore,Pending,Negative,Disappointed
+STU1505,Cassie Reed,8.33,Testing,Chennai,Pending,Unknown,Disappointed
+STU1200,Adriana Sims,7.38,Testing,Hyderabad,Not Offered,Neutral,Excited
+STU1147,Christopher Dean,3.08,Business Analyst,Bangalore,Not Offered,Positive,Happy
+STU1703,David Tucker,5.13,Testing,Pune,Not Offered,Unknown,Disappointed
+STU1317,Carolyn Holt,5.47,Software,Chennai,Offered,Neutral,Excited
+STU1249,Mr.E Ugene Baker,5.06,Data Science,Remote,Not Offered,Positive,Happy
+STU1979,Caitlin Park,5.47,Testing,Hyderabad,Not Offered,Neutral,Confident
+STU1587,Marvin Ramirez,5.43,Software,Pune,Offered,Negative,Excited
+STU1164,Cody Rodriguez,8.07,Networking,Chennai,Not Offered,Negative,Nervous
+STU1261,Kevin Brooks,4.0,Networking,Pune,Not Offered,Positive,Nervous
+STU1269,Colleen Colno,4.8,Software,Pune,Pending,Unknown,Excited
+STU1958,Traci Riddle,7.92,Testing,Bangalore,Pending,Negative,Excited
+STU1396,Christine Peters,7.38,Unknown,Remote,Pending,Positive,Confident
+STU1050,Michael Fox,3.85,Testing,Bangalore,Offered,Negative,Confident
+STU1916,Deward Johnson,8.07,Business Analyst,Delhi,Offered,Positive,Disappointed
+STU1279,Edide Newman,4.3,Data Science,Unknown,Offered,Positive,Confident
+STU1131,Stac Ydiaz,3.97,Business Analyst,Remote,Not Offered,Negative,Confident
+STU1275,Edward Patterson,3.0,Ai/Ml,Chennai,Offered,Neutral,Confident
+STU1298,Veronica Gibson,6.54,Testing,Bangalore,Pending,Negative,Confident
+STU1280,Sara Hpeck,3.0,Ai/Ml,Remote,Offered,Positive,Disappointed
+STU1172,Atnonio Wood,6.69,Ai/Ml,Bangalore,Not Offered,Neutral,Disappointed
+STU1712,Ashley Jeffesron,5.77,Ai/Ml,Delhi,Not Offered,Negative,Confident
+STU1854,Michael Flores,5.45,Devops,Delhi,Pending,Positive,Happy
+STU1007,Jerry Shaw,4.45,Software,Remote,Not Offered,Negative,Happy
+STU1532,Ethan Allen,5.2,Business Analyst,Remote,Not Offered,Negative,Happy
+STU1801,Kathlee Nparks,3.82,Ai/Ml,Delhi,Pending,Positive,Happy
+STU1756,Tonya Iwlson,3.3,Devops,Delhi,Pending,Negative,Happy
+STU1918,Maureen Nelson,6.76,Ai/Ml,Bangalore,Pending,Positive,Excited
+STU1948,Dvein Ball,5.5,Networking,Delhi,Offered,Neutral,Excited
+STU1456,Joe Schneider,4.19,Ai/Ml,Chennai,Offered,Negative,Unknown
+STU1936,Carl Padilla,3.88,Devops,Chennai,Offered,Positive,Disappointed
+STU1095,Theresa Sparks,7.44,Unknown,Chennai,Unknown,Positive,Disappointed
+STU1350,Katherine Anthony,5.13,Business Analyst,Chennai,Not Offered,Neutral,Disappointed
+STU1043,Debra Smith,7.4,Software,Bangalore,Offered,Positive,Confident
+STU1697,Michael Young,4.46,Testing,Hyderabad,Offered,Positive,Happy
+STU1167,Joshuam Artinez,4.38,Software,Bangalore,Pending,Negative,Confident
+STU1196,Kristie Copoer,8.25,Devops,Remote,Not Offered,Negative,Happy
+STU1794,Casey Johnson,5.65,Business Analyst,Remote,Not Offered,Positive,Confident
+STU1462,Mary Smith,7.32,Testing,Remote,Not Offered,Neutral,Excited
+STU1267,James Moses,6.67,Software,Bangalore,Not Offered,Negative,Happy
+STU1859,Alexis Nguyen,3.0,Software,Bangalore,Pending,Negative,Excited
+STU1886,Kenneth Schwartz,7.83,Networking,Pune,Not Offered,Neutral,Disappointed
+STU1650,Charles Best,4.43,Data Science,Chennai,Not Offered,Neutral,Confident
+STU1991,Sarah English,4.16,Unknown,Chennai,Offered,Positive,Disappointed
+STU1517,Kaylee Adams,4.66,Networking,Bangalore,Offered,Positive,Disappointed
+STU1712,Shawn Manning,7.73,Software,Hyderabad,Pending,Negative,Disappointed
+STU1713,Kelly Wood,4.11,Ai/Ml,Remote,Offered,Negative,Nervous
+STU1902,Eric Gibbs,6.59,Ai/Ml,Chennai,Pending,Neutral,Disappointed
+STU1764,Antonio Wilcox,3.03,Business Analyst,Bangalore,Pending,Neutral,Happy
+STU1399,Connien Avarro,7.26,Networking,Bangalore,Unknown,Positive,Happy
+STU1712,Deborah Odom,5.37,Unknown,Hyderabad,Pending,Neutral,Happy
+STU1138,Jamei Wilson,5.69,Ai/Ml,Bangalore,Pending,Neutral,Disappointed
+STU1646,Michael Hanson,8.31,Data Science,Pune,Not Offered,Neutral,Nervous
+STU1563,Shane Makc,3.92,Unknown,Unknown,Offered,Neutral,Happy
+STU1114,Sara Franco,8.06,Business Analyst,Delhi,Offered,Neutral,Confident
+STU1706,Anthonyh All,6.67,Ai/Ml,Delhi,Not Offered,Negative,Excited
+STU1487,Dnaiel Huff,3.04,Business Analyst,Pune,Offered,Positive,Confident
+STU1877,Curtis Richards,4.21,Ai/Ml,Hyderabad,Offered,Positive,Excited
+STU1182,Maurice Miller,5.29,Networking,Pune,Offered,Neutral,Confident
+STU1103,Cody White,7.09,Networking,Pune,Not Offered,Positive,Nervous
+STU1753,Sarah Saudners,7.2,Data Science,Remote,Not Offered,Negative,Happy
+STU1967,Emily Brown,6.84,Unknown,Hyderabad,Pending,Positive,Happy
+STU1985,Michael Jefferson,6.52,Testing,Pune,Pending,Negative,Confident
+STU1804,Amy Morris,3.28,Data Science,Delhi,Pending,Neutral,Disappointed
+STU1374,Stephanie Nicholsno,5.55,Testing,Delhi,Unknown,Neutral,Nervous
+STU1839,Johnn Eal,8.1,Unknown,Pune,Pending,Neutral,Confident
+STU1708,Stanley Collins,6.78,Networking,Delhi,Offered,Neutral,Nervous
+STU1156,Haley Wallace,6.35,Devops,Chennai,Offered,Unknown,Excited
+STU1874,Diane Wyatt,6.15,Networking,Delhi,Pending,Positive,Nervous
+STU1266,Michelle Moore,3.61,Devops,Remote,Pending,Neutral,Confident
+STU1553,Catherine Williams,5.14,Unknown,Delhi,Offered,Neutral,Nervous
+STU1389,Brian Jones,8.16,Ai/Ml,Bangalore,Unknown,Negative,Confident
+STU1807,Timoth Yblackwell,7.1,Software,Chennai,Not Offered,Neutral,Happy
+STU1188,Jimmy Rojas,7.78,Devops,Bangalore,Pending,Unknown,Excited
+STU1469,Mrs. Mary Flores,4.03,Ai/Ml,Delhi,Pending,Negative,Confident
+STU1421,Jeffrey Patel,8.15,Ai/Ml,Hyderabad,Offered,Positive,Unknown
+STU1229,Matthew Thoams,5.99,Devops,Hyderabad,Offered,Neutral,Nervous
+STU1825,C Raig Perez,8.34,Networking,Bangalore,Offered,Neutral,Confident
+STU1784,Stephanie Ross,3.82,Software,Delhi,Offered,Negative,Unknown
+STU1730,Courtney Phillips,4.06,Ai/Ml,Bangalore,Offered,Positive,Happy
+STU1808,Puala Pennington,6.06,Software,Chennai,Pending,Negative,Nervous
+STU1709,Afith Kramer,3.43,Ai/Ml,Remote,Offered,Negative,Confident
+STU1310,Joseph Wu,3.29,Networking,Hyderabad,Pending,Positive,Confident
+STU1209,Patricia Jones,3.04,Ai/Ml,Remote,Pending,Positive,Confident
+STU1005,Cathy Miller,6.84,Testing,Hyderabad,Offered,Positive,Nervous
+STU1914,Gerald Moreno,7.57,Business Analyst,Bangalore,Pending,Positive,Confident
+STU1351,Brandon Mccarthy,4.18,Business Analyst,Hyderabad,Pending,Neutral,Excited
+STU1429,Amanda Perkins,4.43,Data Science,Pune,Not Offered,Neutral,Nervous
+STU1711,Kristen Cortez,3.66,Ai/Ml,Pune,Offered,Positive,Excited
+STU1041,Richard Berger,6.62,Testing,Pune,Not Offered,Neutral,Happy
+STU1246,Roy Mathews,7.36,Software,Remote,Pending,Negative,Excited
+STU1252,Katherine Skinner,4.81,Software,Pune,Not Offered,Negative,Disappointed
+STU1754,Sharon Shah Md,4.22,Data Science,Remote,Not Offered,Neutral,Nervous
+STU1840,Diamond Shaffer,3.3,Devops,Hyderabad,Offered,Negative,Disappointed
+STU1184,Michael Bauer,7.75,Testing,Pune,Not Offered,Negative,Nervous
+STU1613,Jonathan Meyre,6.23,Ai/Ml,Remote,Pending,Negative,Happy
+STU1712,Shane Jnoes,6.48,Data Science,Delhi,Offered,Positive,Excited
+STU1363,Kathryn Wilson,5.85,Testing,Bangalore,Offered,Neutral,Excited
+STU1643,Imchael Dickson,4.75,Testing,Bangalore,Offered,Positive,Excited
+STU1712,Ernest Chapman,3.4,Devops,Chennai,Not Offered,Positive,Excited
+STU1343,Jorge Hernandez,5.0,Ai/Ml,Remote,Pending,Positive,Happy
+STU1204,Kimberyl Ramsey,5.53,Devops,Chennai,Not Offered,Neutral,Confident
+STU1235,Benjamin House,7.39,Software,Remote,Offered,Positive,Happy
+STU1344,Kurt Riddle,3.79,Business Analyst,Remote,Not Offered,Positive,Excited
+STU1353,Amy Murphy,8.48,Ai/Ml,Remote,Not Offered,Negative,Nervous
+STU1035,Alexandra Martinez,5.48,Data Science,Unknown,Offered,Neutral,Happy
+STU1260,Patricia Gray,3.38,Devops,Remote,Offered,Positive,Confident
+STU1018,Christopher Nguyen,4.46,Data Science,Remote,Pending,Negative,Nervous
+STU1822,Nancy Mills,7.02,Data Science,Chennai,Not Offered,Negative,Confident
+STU1746,David Benton,7.21,Software,Delhi,Not Offered,Negative,Nervous
+STU1048,Teresa Dunn,5.08,Networking,Hyderabad,Not Offered,Neutral,Unknown
+STU1845,Ashley Mahoney,6.06,Data Science,Bangalore,Pending,Neutral,Happy
+STU1171,Erica Franklin,8.33,Networking,Hyderabad,Not Offered,Neutral,Nervous
+STU1710,Patrick Leon,7.95,Ai/Ml,Delhi,Pending,Negative,Excited
+STU1320,Cassandra Grimes,4.31,Devops,Delhi,Not Offered,Positive,Unknown
+STU1585,Jermey Rodriguez,7.69,Ai/Ml,Hyderabad,Pending,Positive,Happy
+STU1226,John Miller,7.08,Data Science,Pune,Pending,Positive,Unknown
+STU1145,Karen Brady,4.52,Business Analyst,Delhi,Pending,Neutral,Happy
+STU1102,John Wong,7.48,Unknown,Pune,Pending,Neutral,Excited
+STU1052,Jasmine Barnett,5.77,Unknown,Delhi,Offered,Positive,Confident
+STU1565,Mr. Gregory Joseph,7.08,Ai/Ml,Pune,Pending,Unknown,Happy
+STU1004,Eric Forbes,5.31,Networking,Delhi,Not Offered,Positive,Excited
+STU1597,Elizabteh Buchanan,3.05,Devops,Bangalore,Not Offered,Neutral,Excited
+STU1527,Aleaxnder Edwards,6.26,Business Analyst,Bangalore,Pending,Negative,Happy
+STU1830,Jsaon Salazar,5.98,Devops,Hyderabad,Pending,Positive,Nervous
+STU1491,Michael Santiago Md,7.37,Software,Hyderabad,Unknown,Neutral,Confident
+STU1327,Yolanda Daivs,4.0,Software,Hyderabad,Offered,Negative,Happy
+STU1662,Kimberly Page,4.4,Ai/Ml,Delhi,Offered,Neutral,Nervous
+STU1999,Heather Avila,5.88,Devops,Delhi,Not Offered,Neutral,Disappointed
+STU1239,Ronald Mayo,6.27,Networking,Delhi,Offered,Negative,Happy
+STU1274,Joshua Sanders,5.23,Testing,Bangalore,Pending,Neutral,Nervous
+STU1775,Anthony Curz,3.27,Software,Unknown,Not Offered,Neutral,Happy
+STU1318,Ednise Johnson,7.6,Business Analyst,Remote,Pending,Negative,Disappointed
+STU1273,Christopher Boyd,6.15,Devops,Remote,Not Offered,Neutral,Happy
+STU1057,Lisa Foster,4.31,Networking,Bangalore,Pending,Unknown,Nervous
+STU1373,Miss Abigail Myers,3.4,Software,Bangalore,Not Offered,Neutral,Unknown
+STU1431,Ronald Mathis,6.81,Software,Remote,Offered,Neutral,Nervous
+STU1345,Heather Lane,3.37,Ai/Ml,Unknown,Not Offered,Neutral,Unknown
+STU1055,Katherine Rocha,6.41,Networking,Remote,Pending,Negative,Confident
+STU1599,Erci Brown,7.73,Software,Chennai,Offered,Positive,Confident
+STU1028,Cassandra Daniel,7.19,Business Analyst,Delhi,Offered,Negative,Nervous
+STU1294,Marcus Thompson,6.07,Networking,Hyderabad,Not Offered,Negative,Confident
+STU1444,James Holmes,3.25,Testing,Remote,Offered,Negative,Happy
+STU1375,Jodi White,7.04,Ai/Ml,Hyderabad,Not Offered,Positive,Nervous
+STU1648,Thomas Franklin,3.22,Ai/Ml,Hyderabad,Unknown,Positive,Excited
+STU1871,Jeffrey Johnson,7.38,Unknown,Delhi,Unknown,Negative,Excited
+STU1920,M.R Joshua Brown Phd,7.14,Software,Pune,Pending,Positive,Unknown
+STU1992,Erica Howel L,6.02,Unknown,Pune,Pending,Positive,Unknown
+STU1054,Thomas Goodwin,5.22,Business Analyst,Bangalore,Pending,Negative,Happy
+STU1117,Thomas Lee,4.16,Testing,Hyderabad,Not Offered,Neutral,Unknown
+STU1072,Katherine Spencer,6.67,Testing,Delhi,Not Offered,Negative,Excited
+STU1626,Paula Jenkins,6.0,Devops,Remote,Pending,Neutral,Excited
+STU1314,Alec Vincent,5.06,Networking,Chennai,Not Offered,Positive,Happy
+STU1270,Jodi Ramirez,3.71,Business Analyst,Remote,Offered,Negative,Confident
+STU1712,Theresa Wilson,5.4,Networking,Chennai,Not Offered,Negative,Disappointed
+STU1031,Thomas Lyons,7.49,Ai/Ml,Delhi,Offered,Positive,Disappointed
+STU1786,Fredreick Warner,5.55,Unknown,Bangalore,Offered,Neutral,Nervous
+STU1803,Allison Perez,3.41,Networking,Hyderabad,Offered,Neutral,Nervous
+STU1036,Cody Sherman,6.24,Unknown,Delhi,Offered,Positive,Unknown
+STU1162,Sarah Johnston,3.63,Data Science,Remote,Offered,Neutral,Excited
+STU1326,Loretta Miller,3.24,Networking,Hyderabad,Not Offered,Negative,Happy
+STU1943,Robert Tran,6.38,Devops,Chennai,Not Offered,Positive,Happy
+STU1395,Tony Hayes,5.03,Devops,Chennai,Not Offered,Negative,Nervous
+STU1372,Gar Ygibbs,4.35,Ai/Ml,Remote,Unknown,Neutral,Disappointed
+STU1554,Gary Winters,7.65,Business Analyst,Bangalore,Pending,Negative,Nervous
+STU1937,Margaret Little,8.09,Networking,Chennai,Offered,Neutral,Excited
+STU1100,John Taylor,4.37,Ai/Ml,Chennai,Not Offered,Positive,Disappointed
+STU1729,Cindy Taylor,3.75,Unknown,Delhi,Pending,Positive,Excited
+STU1210,Daniel Anderson,7.0,Ai/Ml,Hyderabad,Offered,Negative,Nervous
+STU1369,Nicole Evans,8.22,Unknown,Delhi,Not Offered,Negative,Excited
+STU1773,Jason May,5.06,Devops,Unknown,Pending,Negative,Happy
+STU1771,Brenda Brown,3.11,Data Science,Remote,Offered,Positive,Happy
+STU1203,Kellyc Ollins,5.74,Business Analyst,Bangalore,Offered,Neutral,Nervous
+STU1787,Jessica Sellers,7.0,Testing,Pune,Pending,Positive,Happy
+STU1847,Lisa Kellre,6.28,Ai/Ml,Remote,Pending,Negative,Nervous
+STU1694,Steven Patterson,8.42,Networking,Remote,Offered,Neutral,Excited
+STU1951,Nicole Boyd,4.38,Networking,Pune,Pending,Neutral,Excited
+STU1185,Jeremy Rodriguez,7.51,Testing,Remote,Not Offered,Negative,Confident
+STU1367,Walter Jimenez,8.18,Data Science,Bangalore,Pending,Negative,Confident
+STU1667,Robetr Morrow,6.61,Testing,Delhi,Pending,Positive,Excited
+STU1406,Joshua Smith,6.36,Data Science,Bangalore,Unknown,Unknown,Nervous
+STU1078,David Kim,5.19,Testing,Chennai,Not Offered,Neutral,Confident
+STU1524,Lgoan Montgomery,8.31,Unknown,Hyderabad,Pending,Unknown,Disappointed
+STU1479,Emily Gross,7.58,Networking,Delhi,Pending,Negative,Nervous
+STU1868,Michelle Smith,4.59,Devops,Hyderabad,Pending,Positive,Nervous
+STU1079,Luis Wilson,5.2,Ai/Ml,Delhi,Not Offered,Positive,Happy
+STU1177,Sean Barber,4.12,Business Analyst,Bangalore,Not Offered,Neutral,Disappointed
+STU1384,Christopher Stevenson,3.04,Software,Pune,Offered,Neutral,Nervous
+STU1872,Steven Johnson,4.64,Ai/Ml,Remote,Unknown,Neutral,Happy
+STU1972,Emily Rosario,4.54,Data Science,Delhi,Offered,Negative,Excited
+STU1221,Randy Green,5.59,Business Analyst,Delhi,Not Offered,Negative,Excited
+STU1291,Angela Carpenter,5.88,Business Analyst,Bangalore,Not Offered,Neutral,Nervous
+STU1674,Samuel Crane,7.44,Testing,Remote,Offered,Neutral,Happy
+STU1802,Tayna Walker,6.54,Data Science,Delhi,Not Offered,Neutral,Excited
+STU1637,Jessica Marks,8.41,Networking,Pune,Offered,Positive,Nervous
+STU1954,Dawn Robinson,6.49,Unknown,Remote,Pending,Positive,Nervous
+STU1726,Shanonn Davis,6.33,Unknown,Bangalore,Not Offered,Unknown,Disappointed
+STU1170,Michael Davidson I V,8.04,Data Science,Unknown,Not Offered,Negative,Disappointed
+STU1598,Thomas Martin,6.45,Data Science,Pune,Pending,Negative,Disappointed
+STU1090,Cory Keith,4.16,Ai/Ml,Delhi,Pending,Negative,Nervous
+STU1075,Teresa Rios,4.47,Ai/Ml,Remote,Offered,Neutral,Happy
+STU1336,Bryan Palmer,7.92,Networking,Hyderabad,Offered,Neutral,Disappointed
+STU1913,Ralph Howell,4.19,Business Analyst,Pune,Not Offered,Positive,Excited
+STU1788,Lawrence Rodriguez,7.68,Software,Chennai,Offered,Negative,Excited
+STU1378,Amy Mcgrath,8.2,Ai/Ml,Unknown,Not Offered,Positive,Excited
+STU1097,Traivs Henry,4.07,Devops,Pune,Not Offered,Neutral,Excited
+STU1917,Blake Larson,5.12,Software,Chennai,Offered,Negative,Confident
+STU1561,Matthew Richard,3.75,Ai/Ml,Pune,Pending,Negative,Disappointed
+STU1901,David Chavez,6.14,Networking,Remote,Not Offered,Neutral,Confident
+STU1712,Jennifer Smith,6.74,Devops,Chennai,Pending,Neutral,Nervous
+STU1447,Daniel Yatse,5.06,Networking,Pune,Not Offered,Neutral,Happy
+STU1725,Benjamin Arnold,3.74,Devops,Pune,Not Offered,Neutral,Disappointed
+STU1523,Luis Porter,4.76,Devops,Bangalore,Not Offered,Neutral,Excited
+STU1534,Sabrina Brown,3.6,Data Science,Remote,Pending,Neutral,Excited
+STU1894,Michael Gill,3.06,Data Science,Delhi,Pending,Positive,Confident
+STU1151,Julie Fernandez,5.2,Software,Delhi,Unknown,Negative,Happy
+STU1795,Lisa Moreno,5.09,Testing,Delhi,Offered,Negative,Excited
+STU1641,Sarah Taylor,3.34,Unknown,Bangalore,Offered,Neutral,Nervous
+STU1335,Dr. Jose Thomas Dvm,3.68,Testing,Pune,Not Offered,Negative,Disappointed
+STU1013,Alyssa Mcdaniel,6.35,Data Science,Delhi,Pending,Positive,Excited
+STU1912,Derrick Conrad,6.51,Devops,Remote,Pending,Neutral,Happy
+STU1381,Amrk Fowler,3.13,Networking,Delhi,Not Offered,Positive,Excited
+STU1449,Meilnda Payne,3.65,Business Analyst,Pune,Pending,Positive,Excited
+STU1074,Kyle Johnson,3.99,Testing,Pune,Pending,Negative,Excited
+STU1827,Christopher Thompson,7.73,Devops,Remote,Pending,Negative,Excited
+STU1482,Allison Williams,5.69,Business Analyst,Remote,Offered,Negative,Happy
+STU1522,Stephen Smith,5.4,Ai/Ml,Remote,Pending,Positive,Nervous
+STU1236,John Stone,4.97,Ai/Ml,Unknown,Pending,Neutral,Happy
+STU1059,Dylan Phillips,8.0,Software,Chennai,Pending,Positive,Confident
+STU1022,Jsohua Butler,6.28,Networking,Pune,Pending,Neutral,Confident
+STU1655,Vernon Lopez,7.96,Networking,Unknown,Offered,Neutral,Happy
+STU1408,Rhonda Walton,4.74,Testing,Delhi,Pending,Neutral,Nervous
+STU1728,Erik Henry,7.35,Software,Hyderabad,Pending,Negative,Disappointed
+STU1712,Dr. Shaun Barker,5.01,Devops,Bangalore,Not Offered,Positive,Unknown
+STU1011,Nicholas Cook,5.09,Networking,Remote,Not Offered,Positive,Nervous
+STU1863,Chad Hall,3.98,Testing,Delhi,Offered,Unknown,Excited
+STU1485,Ryan Dean,3.05,Business Analyst,Pune,Not Offered,Positive,Confident
+STU1227,Fred Ford,6.39,Testing,Chennai,Pending,Neutral,Excited
+STU1299,Paula Reid,3.0,Devops,Pune,Pending,Neutral,Happy
+STU1483,Melissam Artinez,7.61,Software,Remote,Offered,Positive,Disappointed
+STU1388,Geoffrey Morales,3.65,Software,Pune,Not Offered,Neutral,Confident
+STU1511,Edward Rohdes,4.98,Testing,Chennai,Unknown,Positive,Excited
+STU1543,Kristin Mcdaniel,3.54,Devops,Remote,Not Offered,Neutral,Happy
+STU1525,Nathaniel Griffin,8.32,Ai/Ml,Bangalore,Not Offered,Neutral,Nervous
+STU1733,Clinton Medina,4.33,Networking,Unknown,Not Offered,Positive,Disappointed
+STU1757,Keith Jenkins,5.6,Data Science,Unknown,Offered,Negative,Disappointed
+STU1590,Crystal Johnson,5.2,Testing,Remote,Pending,Positive,Disappointed
+STU1978,Holly Martin,3.33,Ai/Ml,Hyderabad,Not Offered,Negative,Happy
+STU1828,Eddie Williams,4.1,Business Analyst,Remote,Not Offered,Negative,Unknown
+STU1303,Yvonne Barrett,7.82,Business Analyst,Bangalore,Unknown,Neutral,Excited
+STU1285,Julie Abbott,5.49,Software,Hyderabad,Not Offered,Positive,Happy
+STU1605,Rein Ramirez,4.33,Devops,Delhi,Offered,Negative,Happy
+STU1425,Dr. Tammy Hernandez Dds,6.95,Software,Remote,Not Offered,Neutral,Confident
+STU1973,Roger Gomez,7.48,Devops,Hyderabad,Offered,Negative,Disappointed
+STU1107,James Llody,5.0,Data Science,Remote,Offered,Positive,Disappointed
+STU1721,Teresa Parker Dds,6.4,Devops,Remote,Not Offered,Positive,Disappointed
+STU1816,Andrew Torres,6.36,Data Science,Chennai,Not Offered,Positive,Disappointed
+STU1584,Aaron Osborn,7.56,Testing,Delhi,Pending,Positive,Confident
+STU1682,Mary Roberts,7.68,Ai/Ml,Delhi,Offered,Positive,Confident
+STU1352,Joanne George,3.67,Ai/Ml,Chennai,Not Offered,Positive,Disappointed
+STU1415,Kayla Cruz,3.29,Networking,Hyderabad,Pending,Unknown,Happy
+STU1458,Kimberly Friedman,7.25,Ai/Ml,Hyderabad,Offered,Neutral,Excited
+STU1308,Daniel Davis,8.41,Networking,Hyderabad,Not Offered,Negative,Confident
+STU1346,Susan Reilly,8.22,Software,Delhi,Offered,Negative,Disappointed
+STU1923,Kevin Cunningham,4.26,Ai/Ml,Pune,Not Offered,Neutral,Confident
+STU1882,James Johnson,5.48,Business Analyst,Remote,Unknown,Negative,Confident
+STU1368,Gregory Gonzales,4.86,Business Analyst,Chennai,Offered,Unknown,Happy
+STU1977,Vicotria Compton,7.72,Software,Pune,Offered,Negative,Excited
+STU1966,Stephanie Burke Md,5.76,Networking,Remote,Offered,Neutral,Happy
+STU1338,Nicole Reyes,3.43,Business Analyst,Bangalore,Pending,Neutral,Nervous
+STU1652,Sydney George,3.67,Software,Bangalore,Offered,Positive,Disappointed
+STU1237,Casey Robinson,3.96,Software,Bangalore,Pending,Neutral,Confident
+STU1453,Christina Henry,6.38,Software,Bangalore,Offered,Positive,Happy
+STU1512,Ronald Pierce,5.37,Business Analyst,Delhi,Pending,Neutral,Happy
+STU1934,Jessica Small,7.11,Networking,Remote,Offered,Positive,Excited
+STU1907,Andre Jones,6.64,Networking,Unknown,Pending,Positive,Disappointed
+STU1880,Sandra Gonzalez,6.99,Networking,Hyderabad,Not Offered,Positive,Excited
+STU1994,Joel Martinez,4.26,Devops,Hyderabad,Not Offered,Negative,Excited
+STU1240,Brandon Pace,7.0,Ai/Ml,Remote,Pending,Neutral,Disappointed
+STU1778,Eric Roberts,6.43,Devops,Bangalore,Not Offered,Positive,Confident
+STU1925,Debbie Fuller,3.74,Networking,Bangalore,Offered,Neutral,Confident
+STU1600,Dianef Orbes,7.02,Testing,Pune,Not Offered,Positive,Unknown
+STU1178,Lisa Turner,3.67,Devops,Delhi,Offered,Negative,Excited
+STU1712,Joseph Brown,6.59,Business Analyst,Chennai,Offered,Positive,Excited
+STU1243,Claudia Jones,4.77,Data Science,Chennai,Offered,Neutral,Confident
+STU1328,Marie Bauer,7.0,Devops,Hyderabad,Offered,Positive,Nervous
+STU1202,Luke Garcia,3.96,Business Analyst,Pune,Pending,Negative,Unknown
+STU1300,Kevin Anderson,4.99,Data Science,Bangalore,Not Offered,Neutral,Excited
+STU1712,Joseph Walton,6.09,Business Analyst,Delhi,Pending,Negative,Disappointed
+STU1230,Alyssa Williams,4.04,Software,Pune,Unknown,Negative,Excited
+STU1306,Beverly Wilosn,6.36,Ai/Ml,Remote,Not Offered,Positive,Confident
+STU1793,Ronlad Bowers,8.4,Ai/Ml,Bangalore,Offered,Neutral,Confident
+STU1696,Shawn Colon,4.13,Data Science,Pune,Pending,Negative,Confident
+STU1263,Michael Cwoan,3.86,Ai/Ml,Delhi,Offered,Negative,Happy
+STU1938,Amy Chavez,5.0,Business Analyst,Chennai,Pending,Neutral,Disappointed
+STU1232,Nicole Kline,8.44,Unknown,Delhi,Offered,Positive,Confident
+STU1150,Cameron West,4.87,Software,Hyderabad,Not Offered,Unknown,Happy
+STU1832,Kaitlyn Green,6.71,Ai/Ml,Delhi,Not Offered,Neutral,Happy
+STU1132,Robert Eaotn,7.26,Networking,Pune,Pending,Negative,Nervous
+STU1009,Angela Ortzi,7.87,Testing,Delhi,Offered,Negative,Happy
+STU1254,Andrea Gonzalez,4.93,Business Analyst,Delhi,Offered,Positive,Disappointed
+STU1891,Christopher Smith,4.43,Business Analyst,Pune,Pending,Positive,Nervous
+STU1397,Angela Garcia,5.61,Devops,Delhi,Pending,Positive,Happy
+STU1437,Edgar Gonzalez,5.9,Testing,Chennai,Pending,Positive,Unknown
+STU1082,Ehather Smith,6.33,Business Analyst,Chennai,Not Offered,Negative,Excited
+STU1064,Jennifer Schneider,7.89,Devops,Delhi,Offered,Neutral,Nervous
+STU1798,Jose Williams,7.22,Business Analyst,Remote,Pending,Positive,Nervous
+STU1705,Kristopher Fields,6.1,Data Science,Remote,Pending,Positive,Happy
+STU1541,Kevin Farrell,3.64,Devops,Bangalore,Not Offered,Neutral,Nervous
+STU1470,Connie Garcia,4.19,Data Science,Hyderabad,Not Offered,Unknown,Excited
+STU1712,Erica Kim,3.29,Testing,Bangalore,Pending,Unknown,Happy
+STU1426,Nichole Kelley,6.71,Data Science,Bangalore,Pending,Negative,Disappointed
+STU1528,Chelsea Price,8.24,Networking,Remote,Offered,Neutral,Nervous
+STU1712,Peter Duke,4.72,Devops,Hyderabad,Pending,Neutral,Confident
+STU1531,Kirsetn Simpson,7.34,Software,Pune,Pending,Neutral,Confident
+STU1110,Christopher Kelley,5.09,Software,Hyderabad,Not Offered,Neutral,Disappointed
+STU1684,Kristin Miller,3.57,Unknown,Bangalore,Not Offered,Negative,Happy
+STU1774,Jenna Rogers,6.27,Software,Remote,Offered,Negative,Happy
+STU1457,Steven Lee,4.29,Devops,Delhi,Not Offered,Negative,Confident
+STU1656,Ryan Cummings,3.23,Networking,Chennai,Offered,Negative,Disappointed
+STU1121,Jasmine Arnold,4.31,Networking,Remote,Offered,Negative,Excited
+STU1654,Jacqueline Smith,4.42,Ai/Ml,Chennai,Offered,Positive,Excited
+STU1678,David Clark,7.03,Networking,Remote,Not Offered,Negative,Nervous
+STU1499,Austin Diaz,6.0,Data Science,Hyderabad,Offered,Positive,Confident
+STU1463,Pamela Maldnoado,4.65,Data Science,Delhi,Not Offered,Positive,Excited
+STU1620,Elizabeth Williams,7.24,Software,Hyderabad,Not Offered,Neutral,Confident
+STU1712,Dana Lee,4.1,Ai/Ml,Bangalore,Not Offered,Negative,Nervous
+STU1876,Brian Moore,7.98,Ai/Ml,Delhi,Offered,Positive,Excited
+STU1956,Todd Hansen,4.37,Software,Pune,Pending,Negative,Nervous
+STU1040,April Douglas,7.32,Unknown,Pune,Offered,Positive,Happy
+STU1727,Partick Miller,7.08,Ai/Ml,Unknown,Not Offered,Positive,Confident
+STU1217,Debbie Davis,7.42,Networking,Chennai,Offered,Unknown,Disappointed
+STU1307,Kelsey Le,4.0,Ai/Ml,Pune,Offered,Neutral,Confident
+STU1536,Michele Smith Md,8.32,Testing,Pune,Offered,Positive,Happy
+STU1712,Victoria Brown,5.74,Data Science,Bangalore,Pending,Positive,Nervous
+STU1157,Danielle Thompson,4.46,Software,Bangalore,Offered,Positive,Confident
+STU1250,Brian Hughes,7.57,Software,Pune,Offered,Negative,Nervous
+STU1124,Tara Bryant,6.18,Testing,Delhi,Unknown,Neutral,Disappointed
+STU1735,Mackenzie Moyer,4.57,Networking,Chennai,Offered,Negative,Excited
+STU1329,Yolanda Watson,6.0,Ai/Ml,Remote,Offered,Negative,Disappointed
+STU1349,Mary Cooper,8.28,Software,Remote,Offered,Unknown,Confident
+STU1521,Cirstian Stanton,4.83,Business Analyst,Pune,Not Offered,Neutral,Nervous
+STU1712,James Harris,7.47,Business Analyst,Remote,Not Offered,Positive,Excited
+STU1169,Jasmine Green,7.2,Data Science,Pune,Pending,Negative,Disappointed
+STU1542,Craig Fereman,5.5,Data Science,Delhi,Not Offered,Neutral,Disappointed
+STU1712,Stuart James,5.34,Business Analyst,Hyderabad,Not Offered,Negative,Disappointed
+STU1034,Mike Patrick,5.19,Devops,Remote,Not Offered,Unknown,Confident
+STU1309,Melissa Nichols,5.3,Data Science,Bangalore,Pending,Positive,Nervous
+STU1777,Barry Advenport,4.66,Devops,Chennai,Pending,Negative,Nervous
+STU1163,Lisa Williams,3.39,Data Science,Hyderabad,Pending,Negative,Confident
+STU1370,Rachel Bruce,7.22,Networking,Delhi,Pending,Positive,Disappointed
+STU1159,Adam Plamer,5.58,Software,Bangalore,Not Offered,Unknown,Nervous
+STU1287,Eric Glover,8.25,Devops,Chennai,Not Offered,Unknown,Excited
+STU1183,Karen Collins,3.8,Data Science,Delhi,Pending,Negative,Excited
+STU1619,Megan Barrett,3.92,Data Science,Unknown,Not Offered,Negative,Happy
+STU1478,Leslie Meyrs,4.62,Data Science,Hyderabad,Offered,Neutral,Confident
+STU1580,Lindsey Kaufman,6.82,Testing,Pune,Unknown,Neutral,Confident
+STU1021,L Aura Clark,7.74,Data Science,Unknown,Offered,Negative,Disappointed
+STU1752,Samuel Santiago,3.54,Data Science,Remote,Not Offered,Negative,Confident
+STU1687,Laurar Amos,4.93,Ai/Ml,Chennai,Pending,Positive,Happy
+STU1283,Maria Reed,5.42,Networking,Pune,Pending,Unknown,Nervous
+STU1820,Jimmy Thompson,5.0,Software,Delhi,Not Offered,Negative,Disappointed
+STU1990,Tamara Smith,3.69,Data Science,Remote,Not Offered,Negative,Happy
+STU1738,Mr. Kenneth Gacria,8.01,Devops,Bangalore,Pending,Positive,Excited
+STU1963,Nathaniel Reyes,6.41,Networking,Delhi,Not Offered,Neutral,Excited
+STU1160,Jennifer Morris,6.87,Unknown,Chennai,Pending,Positive,Nervous
+STU1446,Imchael Harrell,3.99,Data Science,Remote,Pending,Negative,Disappointed
+STU1120,Tracy Hunter,7.15,Data Science,Bangalore,Offered,Negative,Excited
+STU1953,Nicole Pugh,7.74,Networking,Chennai,Not Offered,Positive,Disappointed
+STU1769,Jessica Graham,6.28,Testing,Pune,Pending,Positive,Unknown
+STU1770,Danielle Robinson,8.48,Networking,Hyderabad,Offered,Positive,Disappointed
+STU1392,Evelyn Phillips,3.77,Business Analyst,Hyderabad,Offered,Unknown,Confident
+STU1855,Matthew Scmhidt,6.75,Testing,Pune,Offered,Neutral,Nervous
+STU1148,Davidj Ames,6.04,Devops,Bangalore,Pending,Neutral,Happy
+STU1192,Christina Rivera,7.78,Ai/Ml,Pune,Offered,Negative,Disappointed
+STU1181,Maria Smith,5.74,Devops,Hyderabad,Pending,Negative,Nervous
+STU1922,Zachary Lin,5.31,Ai/Ml,Chennai,Pending,Negative,Disappointed
+STU1175,April Hernandez,6.62,Business Analyst,Pune,Not Offered,Unknown,Excited
+STU1814,Christopher Conlye,5.06,Software,Chennai,Offered,Neutral,Excited
+STU1712,Walter Chavze,5.56,Testing,Hyderabad,Offered,Negative,Confident
+STU1875,Patrick Hill,4.16,Devops,Remote,Not Offered,Positive,Disappointed
+STU1970,Melissa Curry Dds,4.48,Business Analyst,Hyderabad,Not Offered,Positive,Disappointed
+STU1529,Olivia Castillo,7.57,Software,Pune,Pending,Neutral,Excited
+STU1416,Ashley Russo,6.75,Data Science,Chennai,Pending,Positive,Unknown
+STU1881,Angela Murphy,3.55,Business Analyst,Chennai,Offered,Neutral,Disappointed
+STU1212,Jill Roger Smd,6.46,Devops,Remote,Offered,Neutral,Disappointed
+STU1066,Donald Wilson,5.8,Testing,Chennai,Offered,Negative,Disappointed
+STU1594,James Davis,5.63,Data Science,Pune,Offered,Negative,Happy
+STU1284,Matthew Pena,6.25,Testing,Delhi,Unknown,Neutral,Disappointed
+STU1190,Eileen Spears,6.88,Ai/Ml,Unknown,Not Offered,Negative,Excited
+STU1084,Nicholas Mason,6.78,Devops,Remote,Pending,Positive,Nervous
+STU1242,Kayla Gomez,6.77,Networking,Remote,Not Offered,Positive,Happy
+STU1668,Hannah Browning,6.17,Ai/Ml,Pune,Not Offered,Positive,Excited
+STU1155,Brent Andreson,7.73,Networking,Hyderabad,Pending,Negative,Happy
+STU1331,Haley Arnold,6.94,Networking,Chennai,Not Offered,Positive,Happy
+STU1903,Thomas Cox,8.35,Data Science,Delhi,Not Offered,Neutral,Nervous
+STU1672,Nancy Robles,5.7,Software,Chennai,Offered,Negative,Excited
+STU1356,James Rodriguez,4.23,Data Science,Bangalore,Offered,Unknown,Happy
+STU1857,Mark Ruiz,7.42,Networking,Pune,Offered,Neutral,Excited
+STU1621,Tarcy Goodman,3.4,Devops,Delhi,Pending,Positive,Disappointed
+STU1101,Daniel Stevens,6.67,Business Analyst,Delhi,Not Offered,Neutral,Confident
+STU1228,James Curtis,5.44,Data Science,Hyderabad,Offered,Negative,Nervous
+STU1556,Dr. Destiny Davenport,3.65,Testing,Chennai,Unknown,Neutral,Excited
+STU1767,Michael Randall,3.71,Networking,Delhi,Pending,Neutral,Excited
+STU1136,Tyrone Roach,4.95,Testing,Hyderabad,Not Offered,Negative,Nervous
+STU1712,Gregory Cunningham,5.2,Software,Unknown,Not Offered,Negative,Unknown
+STU1558,Kari Stewart,5.33,Networking,Remote,Pending,Negative,Excited
+STU1094,Karen Lee,7.5,Ai/Ml,Bangalore,Pending,Neutral,Excited
+STU1430,Tamara Hughes,6.2,Business Analyst,Chennai,Not Offered,Negative,Nervous
+STU1616,Allison Leliott,3.3,Devops,Remote,Pending,Unknown,Excited
+STU1278,Tiffany Morgan,5.92,Data Science,Hyderabad,Not Offered,Negative,Excited
+STU1712,Suzanne Garham,3.55,Ai/Ml,Pune,Offered,Positive,Excited
+STU1624,Chery Landerson,4.26,Business Analyst,Chennai,Offered,Positive,Unknown
+STU1245,Daniel Moore Jr.,5.92,Networking,Delhi,Pending,Neutral,Happy
+STU1332,Keivn Knox,7.35,Software,Hyderabad,Not Offered,Negative,Disappointed
+STU1699,Jamie Williams,3.02,Software,Hyderabad,Pending,Negative,Confident
+STU1581,Nancy Wang,3.01,Ai/Ml,Remote,Offered,Negative,Disappointed
+STU1968,Michael Lawson,6.71,Networking,Delhi,Offered,Neutral,Nervous
+STU1289,Michael Terrell,3.57,Ai/Ml,Hyderabad,Pending,Positive,Confident
+STU1719,Sheryl Alvarez,7.83,Testing,Unknown,Pending,Neutral,Confident
+STU1142,Victoria Clay,4.93,Networking,Hyderabad,Not Offered,Neutral,Excited
+STU1632,Sean Apyne,7.07,Data Science,Pune,Not Offered,Negative,Disappointed
+STU1518,Brian Holland,4.52,Testing,Pune,Offered,Neutral,Nervous
+STU1701,Dr. Jonathan Smith,8.37,Networking,Chennai,Not Offered,Neutral,Unknown
+STU1292,Michael Mccoy,5.1,Ai/Ml,Hyderabad,Pending,Negative,Happy
+STU1452,Jose George,3.85,Unknown,Remote,Offered,Positive,Disappointed
+STU1045,Leroy Griffin,7.81,Software,Pune,Pending,Positive,Happy
+STU1944,Mark Reed,8.37,Software,Hyderabad,Not Offered,Neutral,Disappointed
+STU1933,Bonnie Lara,7.26,Networking,Remote,Offered,Negative,Happy
+STU1715,Dr. Jordan Bray,5.19,Testing,Hyderabad,Pending,Neutral,Happy
+STU1736,Tracy Gibson,7.71,Devops,Bangalore,Pending,Positive,Nervous
+STU1856,Cynthai Perez,5.97,Testing,Chennai,Pending,Unknown,Confident
+STU1724,Jill Jenkins,4.54,Networking,Remote,Pending,Positive,Unknown
+STU1734,Dr. Tricia Anderson,6.23,Testing,Hyderabad,Unknown,Neutral,Happy
+STU1026,Martin Clark,8.35,Ai/Ml,Bangalore,Pending,Positive,Nervous
+STU1362,Dennis Ruiz,7.22,Data Science,Pune,Pending,Positive,Happy
+STU1268,Laura Agrcia,3.04,Testing,Bangalore,Offered,Neutral,Nervous
+STU1063,Edward Nguyen,4.65,Devops,Chennai,Offered,Neutral,Happy
+STU1927,Jessica Webb,6.18,Software,Delhi,Offered,Neutral,Excited
+STU1566,Julie Mason,6.15,Unknown,Delhi,Not Offered,Negative,Happy
+STU1993,Amy Williams,4.44,Data Science,Chennai,Pending,Neutral,Nervous
+STU1033,Daryl Salas,8.3,Business Analyst,Remote,Pending,Positive,Nervous
+STU1980,Dr. Brian Bnod,6.07,Ai/Ml,Hyderabad,Not Offered,Positive,Unknown
+STU1852,Ryan Gilbert,4.2,Ai/Ml,Delhi,Pending,Neutral,Confident
+STU1118,Mary Oliver,4.39,Software,Pune,Offered,Negative,Confident
+STU1015,Tracy Carrillo,6.77,Ai/Ml,Chennai,Offered,Positive,Nervous
+STU1578,Jamie Prince,6.18,Testing,Remote,Not Offered,Neutral,Disappointed
+STU1042,Robin Gonzales,6.7,Devops,Chennai,Offered,Neutral,Nervous
+STU1670,Christina Harper,3.16,Devops,Hyderabad,Pending,Negative,Excited
+STU1669,Kevin Holder,4.3,Testing,Remote,Pending,Neutral,Confident
+STU1427,Leslie King,7.55,Business Analyst,Hyderabad,Offered,Neutral,Happy
+STU1174,Lindsay Baker,4.0,Testing,Chennai,Not Offered,Negative,Happy
+STU1760,Michael Bartlett,7.28,Unknown,Hyderabad,Pending,Positive,Nervous
+STU1659,Hannah Thompson,7.86,Unknown,Delhi,Pending,Negative,Excited
+STU1950,Mary Duncan,4.87,Software,Delhi,Not Offered,Negative,Confident
+STU1603,Isaac Young,4.13,Business Analyst,Delhi,Offered,Negative,Disappointed
+STU1751,John Hubabrd,4.65,Data Science,Remote,Pending,Positive,Unknown
+STU1093,Ronald Taylor,4.56,Devops,Remote,Unknown,Neutral,Happy
+STU1657,Dr. Jordan Lopez Phd,7.52,Networking,Pune,Offered,Neutral,Disappointed
+STU1548,Chad Grant,5.18,Devops,Delhi,Offered,Neutral,Confident
+STU1311,Zachary Martinez,7.68,Testing,Chennai,Offered,Neutral,Disappointed
+STU1567,Brittany Parks,7.18,Networking,Delhi,Offered,Neutral,Happy
+STU1800,Kathy Grimes,6.64,Data Science,Pune,Unknown,Negative,Disappointed
+STU1153,Mark Wbeb,3.65,Ai/Ml,Pune,Pending,Negative,Unknown
+STU1116,Seth Berry,7.77,Data Science,Chennai,Not Offered,Neutral,Nervous
+STU1468,Michael Kim,4.48,Devops,Delhi,Pending,Positive,Happy
+STU1443,Bryan Ojhnson,4.4,Software,Unknown,Offered,Negative,Happy
+STU1610,Tammy Hart,7.22,Networking,Remote,Not Offered,Unknown,Confident
+STU1969,Sara Le,6.37,Testing,Bangalore,Pending,Neutral,Excited
+STU1023,Danielel Banks,4.38,Business Analyst,Chennai,Pending,Negative,Happy
+STU1030,Catherine Hoew,4.3,Business Analyst,Chennai,Offered,Negative,Disappointed
+STU1271,Mitchell Newton,7.58,Ai/Ml,Hyderabad,Offered,Neutral,Happy
+STU1000,Eddie Adams,6.52,Software,Remote,Not Offered,Positive,Excited
+STU1435,Rachel Pdailla,5.05,Devops,Delhi,Not Offered,Negative,Excited
+STU1538,Mrs. Gail Powell Md,6.78,Data Science,Pune,Not Offered,Neutral,Disappointed
+STU1568,Kara Kelly,7.05,Devops,Bangalore,Not Offered,Positive,Disappointed
+STU1115,David Davidson,6.1,Software,Chennai,Pending,Neutral,Excited
+STU1508,Jennifer Blackburn,7.39,Devops,Chennai,Offered,Neutral,Unknown
+STU1032,Timothy Davis,8.21,Data Science,Hyderabad,Pending,Negative,Unknown
+STU1952,Kimberly Carpenter Md,7.17,Ai/Ml,Unknown,Pending,Neutral,Confident
+STU1693,Justin Grant,3.88,Software,Delhi,Offered,Neutral,Confident
+STU1038,Dana Mccarty,3.39,Data Science,Hyderabad,Pending,Neutral,Excited
+STU1024,Angela Evans,6.75,Business Analyst,Hyderabad,Pending,Neutral,Happy
+STU1685,Brian Pena,4.31,Testing,Bangalore,Pending,Positive,Nervous
+STU1199,Jacob Cox,5.44,Devops,Hyderabad,Offered,Positive,Nervous
+STU1712,Isaac Gonzalez,3.87,Networking,Hyderabad,Pending,Neutral,Disappointed
+STU1810,Cassandra Graham Md,8.23,Testing,Chennai,Unknown,Neutral,Nervous
+STU1545,Aaron Walker,6.56,Devops,Bangalore,Pending,Positive,Confident
+STU1945,Michael Holmes,5.23,Data Science,Delhi,Offered,Negative,Happy
+STU1258,Sharon Maxwell,3.16,Testing,Remote,Not Offered,Neutral,Nervous
+STU1712,Lisa Pearson,3.35,Devops,Hyderabad,Unknown,Negative,Confident
+STU1264,Lori Carter,4.5,Devops,Pune,Not Offered,Negative,Disappointed
+STU1888,Sharon Andrews,7.72,Data Science,Delhi,Offered,Neutral,Happy
+STU1546,Layssa Smith,3.96,Data Science,Hyderabad,Pending,Neutral,Unknown
+STU1295,Melissa Martinez,7.8,Testing,Chennai,Pending,Negative,Excited
+STU1623,Curtis Vanec,5.02,Testing,Chennai,Pending,Negative,Happy
+STU1692,Margaret Martienz Md,4.4,Software,Chennai,Not Offered,Positive,Disappointed
+STU1105,Michael Oneill,5.42,Unknown,Hyderabad,Unknown,Neutral,Nervous
+STU1071,Suzanne Garner,3.23,Testing,Chennai,Not Offered,Positive,Excited
+STU1234,Rebecca Moore,3.02,Ai/Ml,Bangalore,Offered,Negative,Nervous
+STU1712,Shannon Gonzales,8.22,Testing,Pune,Offered,Negative,Excited
+STU1700,Eric Tucker,5.64,Software,Unknown,Offered,Positive,Nervous
+STU1851,Steve Mann,7.86,Devops,Hyderabad,Unknown,Neutral,Nervous
+STU1520,Leizabeth Cox,4.08,Software,Bangalore,Not Offered,Positive,Unknown
+STU1712,John Vasquez,5.09,Ai/Ml,Remote,Offered,Unknown,Disappointed
+STU1617,George Monroe,3.0,Devops,Bangalore,Pending,Positive,Excited
+STU1049,Wendy Howard,6.83,Devops,Delhi,Pending,Negative,Disappointed
+STU1386,Sheila Hebert,6.09,Testing,Delhi,Not Offered,Positive,Disappointed
+STU1302,Daniel Lee,5.79,Business Analyst,Remote,Pending,Positive,Nervous
+STU1179,Renee Hernandez,4.71,Software,Delhi,Not Offered,Unknown,Excited
+STU1201,Cynthia Adams,4.34,Networking,Delhi,Pending,Positive,Excited
+STU1660,Dennis Cole Md,6.0,Networking,Pune,Pending,Neutral,Happy
+STU1231,Nicholas Woods,6.53,Business Analyst,Chennai,Offered,Neutral,Excited
+STU1450,Carl Baker,7.59,Ai/Ml,Chennai,Not Offered,Neutral,Confident
+STU1712,Bobby Smith,6.78,Testing,Unknown,Not Offered,Positive,Unknown
+STU1898,Theresa Rich,5.85,Ai/Ml,Hyderabad,Not Offered,Neutral,Disappointed
+STU1214,Maria Conley,4.8,Networking,Bangalore,Offered,Positive,Confident
+STU1835,Cherylw Eaver,3.81,Software,Remote,Not Offered,Unknown,Confident
+STU1297,Jerry Greer,3.71,Devops,Chennai,Not Offered,Negative,Disappointed
+STU1799,Devon Peterson,5.86,Devops,Remote,Pending,Positive,Disappointed
+STU1125,Kelsey Rgeene,8.18,Data Science,Chennai,Pending,Negative,Excited
+STU1749,James Badlwin,6.21,Business Analyst,Bangalore,Unknown,Negative,Excited
+STU1551,Rodney Gordon,4.03,Testing,Bangalore,Not Offered,Positive,Nervous
+STU1895,Crystal Amrtin,3.77,Data Science,Bangalore,Unknown,Negative,Unknown
+STU1712,Roger Davis,8.49,Data Science,Delhi,Not Offered,Positive,Happy
+STU1890,Lindsay Cooper,6.18,Ai/Ml,Delhi,Offered,Positive,Confident
+STU1947,Robin Clarke,4.9,Ai/Ml,Hyderabad,Offered,Negative,Excited
+STU1277,Jeremy Perry,4.22,Ai/Ml,Bangalore,Offered,Negative,Happy
+STU1591,Jhon King,6.61,Devops,Chennai,Offered,Positive,Disappointed
+STU1256,Barbara Ortega,7.19,Business Analyst,Bangalore,Not Offered,Negative,Confident
+STU1398,Shawn Parks,6.21,Data Science,Delhi,Pending,Negative,Confident
+STU1113,Casey Russell,6.68,Ai/Ml,Pune,Pending,Positive,Disappointed
+STU1211,Jessica Clark,4.2,Data Science,Delhi,Not Offered,Negative,Excited
+STU1666,Lisa Morris,4.97,Business Analyst,Bangalore,Offered,Positive,Excited
+STU1089,Brenda Brown,6.13,Networking,Delhi,Offered,Neutral,Nervous
+STU1404,Amber Riely,5.89,Testing,Bangalore,Not Offered,Negative,Nervous
+STU1609,Jennife Rellison,8.22,Networking,Delhi,Not Offered,Negative,Confident
+STU1829,Shannon Gonzalez,8.07,Data Science,Remote,Pending,Unknown,Confident
+STU1474,Michael Bryant,4.7,Unknown,Delhi,Not Offered,Neutral,Happy
+STU1919,Todd Carter,5.62,Unknown,Delhi,Offered,Negative,Confident
+STU1027,James Armstrong,7.63,Unknown,Delhi,Offered,Positive,Nervous
+STU1223,Tonya Barrera,3.64,Software,Chennai,Not Offered,Neutral,Happy
+STU1248,Harry Stone,5.29,Software,Hyderabad,Not Offered,Neutral,Nervous
+STU1189,Rober Tcollins,7.71,Networking,Chennai,Unknown,Negative,Unknown
+STU1677,Cody Maxwell,6.22,Testing,Hyderabad,Not Offered,Positive,Excited
+STU1070,Dr. Kyle Vasquez,7.0,Business Analyst,Delhi,Offered,Neutral,Excited
+STU1533,Jason Ramirez,7.35,Testing,Remote,Pending,Negative,Happy
+STU1997,Allison Barker,6.02,Data Science,Remote,Pending,Positive,Confident
+STU1704,Debra Lewis,3.25,Networking,Pune,Not Offered,Positive,Nervous
+STU1723,Ronald Pena,8.06,Testing,Chennai,Not Offered,Neutral,Nervous
+STU1219,Linda Daugherty,3.08,Business Analyst,Unknown,Unknown,Neutral,Nervous
+STU1233,Braldey Ramirez,4.14,Data Science,Bangalore,Not Offered,Positive,Confident
+STU1414,Joshua Alexander,4.32,Software,Remote,Pending,Positive,Excited
+STU1288,Adam Flores,4.77,Networking,Delhi,Offered,Positive,Disappointed
+STU1849,Shaun Douglas,5.89,Data Science,Delhi,Offered,Negative,Excited
+STU1783,Douglas Stevens,3.07,Software,Chennai,Pending,Negative,Disappointed
+STU1366,Darrell Moore,6.38,Unknown,Delhi,Pending,Positive,Confident
+STU1514,William Sims,7.31,Ai/Ml,Pune,Offered,Neutral,Disappointed
+STU1644,Brando Nhughes,7.29,Business Analyst,Chennai,Offered,Positive,Excited
+STU1712,Jaent Martinez,8.49,Ai/Ml,Bangalore,Pending,Negative,Excited
+STU1844,Victoria Spence,7.04,Software,Pune,Offered,Neutral,Nervous
+STU1653,Victoria Gutirerez,5.05,Devops,Remote,Offered,Negative,Confident
+STU1606,Matthew Roberson,8.43,Testing,Bangalore,Unknown,Negative,Disappointed
+STU1333,Thomas Johnson,8.44,Business Analyst,Pune,Not Offered,Positive,Excited
+STU1716,Carolien Thomas,7.33,Business Analyst,Delhi,Pending,Neutral,Happy
+STU1104,Dr. Jeremy Robertson,7.21,Business Analyst,Pune,Pending,Positive,Nervous
+STU1128,Mr. Brian Rodriguez,6.64,Unknown,Delhi,Pending,Neutral,Happy
+STU1785,Christopher Taylor,7.98,Devops,Bangalore,Not Offered,Neutral,Nervous
+STU1998,Amanda Barnett,6.29,Devops,Remote,Pending,Negative,Unknown
+STU1006,Sandra Floyd,3.56,Networking,Chennai,Not Offered,Neutral,Confident
+STU1671,John Rose,6.1,Data Science,Pune,Unknown,Neutral,Excited
+STU1403,Kim Mendez,6.88,Business Analyst,Bangalore,Pending,Neutral,Disappointed
+STU1838,Jeffery Barnes,5.81,Ai/Ml,Remote,Not Offered,Negative,Happy
+STU1549,William Lam,5.4,Software,Remote,Offered,Positive,Nervous
+STU1741,Jeffrey Brown,5.57,Devops,Delhi,Pending,Neutral,Confident
+STU1962,David Hurst,6.38,Unknown,Delhi,Offered,Unknown,Nervous
+STU1061,Kelsey Johns,3.87,Unknown,Delhi,Pending,Neutral,Confident
+STU1526,Colleen Ayala,7.49,Networking,Hyderabad,Offered,Negative,Excited
+STU1445,Mark Jones,8.14,Software,Pune,Offered,Neutral,Disappointed
+STU1037,Catherine Simth,6.89,Software,Bangalore,Unknown,Positive,Nervous
+STU1642,Gina Charles,7.68,Ai/Ml,Pune,Pending,Negative,Nervous
+STU1850,Annette Baker,5.29,Business Analyst,Pune,Offered,Neutral,Excited
+STU1625,Jonathan Moore,3.25,Testing,Pune,Offered,Positive,Happy
+STU1722,Heather Grant,7.89,Testing,Remote,Offered,Positive,Disappointed
+STU1165,Jeffrey Dunn,6.85,Testing,Delhi,Pending,Neutral,Disappointed
+STU1618,Xavier Gray,5.73,Testing,Delhi,Pending,Negative,Nervous
+STU1908,Katie Wililams,6.71,Networking,Bangalore,Pending,Positive,Disappointed
+STU1550,Terry Sanchez,7.14,Ai/Ml,Chennai,Pending,Positive,Confident
+STU1796,Jennifer Adkins,5.66,Networking,Chennai,Not Offered,Neutral,Happy
+STU1400,Brittany Scott,6.15,Devops,Chennai,Offered,Positive,Unknown
+STU1961,Sean Guzman,7.28,Software,Chennai,Pending,Unknown,Disappointed
+STU1602,Ptarick Duran,6.97,Testing,Remote,Offered,Negative,Nervous
+STU1012,Heather Marks,4.95,Devops,Hyderabad,Pending,Negative,Happy
+STU1946,Jeremy Hlal,8.06,Business Analyst,Hyderabad,Pending,Negative,Confident
+STU1714,Joel Sullivan,4.8,Devops,Chennai,Offered,Neutral,Confident
+STU1439,Brianna Reynolds,3.9,Ai/Ml,Delhi,Not Offered,Positive,Excited
+STU1286,Marissa Odwns,6.38,Business Analyst,Pune,Not Offered,Negative,Confident
+STU1144,Heather Trvais,8.23,Devops,Bangalore,Offered,Positive,Disappointed
+STU1732,Troy Rogers,7.53,Business Analyst,Pune,Pending,Positive,Happy
+STU1593,Kathlene Gutierrez,3.05,Devops,Hyderabad,Offered,Neutral,Excited
+STU1413,Monica Lopez,6.83,Data Science,Chennai,Pending,Negative,Confident
+STU1743,Christopher Pugh,6.35,Testing,Remote,Offered,Neutral,Happy
+STU1477,Joseph Taylor,3.09,Business Analyst,Delhi,Pending,Negative,Disappointed
+STU1940,Holly Galvan,8.2,Ai/Ml,Bangalore,Pending,Neutral,Disappointed
+STU1811,Bethany Mccall,6.08,Business Analyst,Delhi,Not Offered,Negative,Nervous
+STU1025,Catherine Ramirez,4.61,Data Science,Pune,Offered,Negative,Nervous
+STU1589,Kathleen Garner,4.38,Testing,Remote,Pending,Positive,Happy
+STU1675,Jeffrey Smith,3.12,Business Analyst,Remote,Offered,Positive,Confident
+STU1081,Jogre Weaver,3.6,Networking,Hyderabad,Pending,Neutral,Disappointed
+STU1361,Brittnay Roman,4.89,Ai/Ml,Delhi,Pending,Negative,Excited
+STU1133,Joe Ojnes,4.77,Data Science,Chennai,Not Offered,Neutral,Excited
+STU1712,Jonathan Shiedls,3.77,Software,Remote,Unknown,Negative,Happy
+STU1019,Jerry Schultz,7.11,Networking,Delhi,Not Offered,Neutral,Excited
+STU1029,Brianna Foster,5.69,Software,Hyderabad,Not Offered,Positive,Happy
+STU1334,Patricia Williams,4.57,Ai/Ml,Chennai,Pending,Neutral,Nervous
+STU1501,Melissa Best,3.89,Data Science,Delhi,Not Offered,Negative,Confident
+STU1983,Jody Eparson,4.79,Business Analyst,Pune,Pending,Neutral,Happy
+STU1583,Mary Parker,4.2,Networking,Bangalore,Not Offered,Neutral,Nervous
+STU1083,Aaron Edwrads,4.4,Devops,Pune,Offered,Negative,Confident
+STU1495,Derek Maddox,6.87,Software,Pune,Not Offered,Negative,Nervous
+STU1173,Melissa Dillon,4.59,Networking,Delhi,Offered,Neutral,Happy
+STU1436,Crystal Hsaw,7.0,Devops,Delhi,Offered,Negative,Disappointed
+STU1488,Brendan Clarke,6.97,Business Analyst,Hyderabad,Offered,Negative,Disappointed
+STU1570,Phillip Turenr,4.0,Devops,Delhi,Pending,Neutral,Confident
+STU1935,Ashley Cameron,5.8,Unknown,Hyderabad,Pending,Negative,Happy
+STU1910,Tracy Taylor,3.74,Business Analyst,Chennai,Pending,Positive,Happy
+STU1466,Kelly Mack,4.34,Data Science,Hyderabad,Pending,Unknown,Disappointed
+STU1869,Kelly Nelson,7.21,Networking,Pune,Not Offered,Negative,Happy
+STU1423,Emily Weaver,5.88,Data Science,Delhi,Not Offered,Neutral,Excited
+STU1149,Denise Macias,7.8,Business Analyst,Hyderabad,Not Offered,Neutral,Disappointed
+STU1516,Sandra Hart,5.87,Devops,Pune,Offered,Positive,Nervous
+STU1218,Vanessa Bishop,8.32,Ai/Ml,Delhi,Not Offered,Positive,Disappointed
+STU1981,Mrs. Robin Yonug,3.67,Ai/Ml,Remote,Pending,Positive,Confident
+STU1494,Kevin King,5.09,Business Analyst,Pune,Offered,Negative,Happy
+STU1639,Marie Murray,5.52,Devops,Chennai,Pending,Unknown,Confident
+STU1464,Debra Davis,4.65,Devops,Bangalore,Not Offered,Positive,Confident
+STU1143,James Hernandez,3.66,Data Science,Hyderabad,Offered,Negative,Confident
+STU1712,Reneeg Raham,3.56,Ai/Ml,Hyderabad,Pending,Negative,Happy
+STU1152,William Herrera,3.83,Ai/Ml,Delhi,Not Offered,Positive,Excited
+STU1238,Justina Rcher,3.63,Software,Pune,Not Offered,Neutral,Confident
+STU1592,Timothy Mitchell,3.43,Business Analyst,Bangalore,Pending,Negative,Disappointed
+STU1629,James Byrant,4.23,Business Analyst,Chennai,Not Offered,Positive,Disappointed
+STU1535,Cheyenne Wilson,6.56,Software,Delhi,Pending,Negative,Disappointed
+STU1900,Anna Baird,6.48,Testing,Remote,Not Offered,Negative,Confident
+STU1247,Karen Holt,5.37,Data Science,Pune,Not Offered,Neutral,Disappointed
+STU1573,Sophia Boyle,5.96,Testing,Remote,Not Offered,Neutral,Confident
+STU1108,Chad Moore,5.24,Business Analyst,Pune,Not Offered,Positive,Excited
+STU1383,Jasmine Monroe,7.85,Devops,Remote,Not Offered,Neutral,Confident
+STU1995,Lori Barker,3.72,Ai/Ml,Bangalore,Offered,Positive,Nervous
+STU1604,Alicia Omss,4.63,Software,Bangalore,Not Offered,Neutral,Happy
+STU1044,Tsephen Sampson,5.47,Networking,Bangalore,Not Offered,Neutral,Excited
+STU1601,Kenneth Knight,4.52,Software,Bangalore,Unknown,Negative,Confident
+STU1405,Justin Jenkins,6.0,Devops,Remote,Pending,Negative,Nervous
+STU1813,Cindy Austin,4.88,Ai/Ml,Remote,Not Offered,Negative,Confident
+STU1506,Matthew Davis,5.7,Testing,Delhi,Not Offered,Neutral,Excited
+STU1324,Wendy Clayton,5.88,Testing,Unknown,Pending,Negative,Confident
+STU1909,Michelle Wheeler,3.12,Software,Bangalore,Pending,Negative,Excited
+STU1168,Stacey Moreno,8.23,Ai/Ml,Remote,Not Offered,Negative,Happy
+STU1137,Melinda Black,6.06,Business Analyst,Bangalore,Offered,Positive,Disappointed
+STU1422,Shannon Page,6.12,Software,Hyderabad,Not Offered,Neutral,Confident
+STU1220,Jimmy May,6.22,Ai/Ml,Remote,Not Offered,Positive,Excited
+STU1679,Jeffrey Andrews,3.96,Business Analyst,Remote,Pending,Neutral,Excited
+STU1225,Jose Stevenosn,6.69,Devops,Unknown,Pending,Neutral,Confident
+STU1454,Clifford Berry,6.27,Unknown,Delhi,Pending,Negative,Happy
+STU1519,Justin Macias,8.19,Devops,Remote,Not Offered,Negative,Confident
+STU1864,Alexander Morrison,8.01,Networking,Pune,Not Offered,Negative,Disappointed
+STU1627,Kristina Herrera,4.77,Networking,Unknown,Not Offered,Neutral,Happy
+STU1579,Theresa Cooper,3.42,Ai/Ml,Chennai,Not Offered,Negative,Nervous
+STU1355,Timothy Mcmahon,6.91,Devops,Remote,Offered,Neutral,Confident
+STU1789,Amanda Barrera,4.81,Networking,Delhi,Not Offered,Negative,Happy
+STU1955,James Delgado,5.27,Testing,Delhi,Pending,Positive,Nervous
+STU1975,Loretta Mills Dds,7.43,Data Science,Pune,Not Offered,Unknown,Confident
+STU1772,Mr. Richard Brown,6.24,Data Science,Chennai,Not Offered,Negative,Happy
+STU1932,Zachary Christensen,6.08,Networking,Hyderabad,Not Offered,Negative,Nervous
+STU1892,Colleen King,5.16,Ai/Ml,Delhi,Pending,Neutral,Excited
+STU1833,Hsane Perkins,5.88,Software,Pune,Offered,Positive,Unknown
+STU1926,Ariana Fry,7.82,Networking,Hyderabad,Offered,Positive,Happy
+STU1293,Brittany Brock,7.34,Devops,Hyderabad,Offered,Neutral,Happy
+STU1964,Luis Browning,8.41,Business Analyst,Hyderabad,Not Offered,Positive,Confident
+STU1930,Anhtony Adams,6.11,Business Analyst,Hyderabad,Pending,Neutral,Excited
+STU1731,Abigail Winters,5.51,Testing,Remote,Offered,Neutral,Nervous
+STU1740,Janet Buhs,5.0,Networking,Hyderabad,Not Offered,Neutral,Excited
+STU1010,Michael Fowler,3.2,Data Science,Hyderabad,Offered,Positive,Happy
+STU1712,Katrina Arroyo,6.17,Devops,Delhi,Offered,Neutral,Nervous
+STU1540,Kirstine Cox,8.49,Networking,Chennai,Not Offered,Neutral,Happy
+STU1251,Alexis Moody Md,7.46,Business Analyst,Chennai,Pending,Negative,Confident
+STU1207,Samuel Gordon,3.59,Networking,Delhi,Not Offered,Negative,Nervous
+STU1393,Alan Nelson,7.07,Testing,Unknown,Not Offered,Negative,Confident
+STU1636,Andrew Shannon,7.67,Devops,Hyderabad,Offered,Positive,Confident
+STU1069,Andrew Boyle,3.05,Software,Remote,Offered,Negative,Happy
+STU1673,Raymond Atkinson,3.11,Networking,Chennai,Not Offered,Negative,Excited
+STU1194,Felicia Johnson,5.58,Testing,Hyderabad,Pending,Negative,Disappointed
+STU1649,Rachel Chung,8.33,Networking,Delhi,Offered,Negative,Nervous
+STU1572,Belnida Riley,7.43,Business Analyst,Hyderabad,Pending,Neutral,Confident
+STU1779,Tiffany Hicks,6.95,Software,Hyderabad,Offered,Positive,Disappointed
+STU1325,Christopher Jordan,7.33,Business Analyst,Delhi,Offered,Neutral,Unknown
+STU1612,Michelel Neal,5.81,Unknown,Bangalore,Pending,Unknown,Disappointed
+STU1312,Amanda Harris,7.98,Data Science,Pune,Offered,Positive,Disappointed
+STU1432,Bobby Mitchell,3.88,Devops,Delhi,Pending,Neutral,Happy
+STU1502,Jodran Hodge,4.82,Ai/Ml,Remote,Offered,Negative,Happy
+STU1712,Jesse Hughes,5.46,Devops,Unknown,Pending,Neutral,Nervous
+STU1718,Cynthia Bailey,8.09,Business Analyst,Chennai,Not Offered,Negative,Nervous
+STU1712,Nichole Ballard,5.96,Data Science,Hyderabad,Offered,Neutral,Happy
+STU1906,Mrs. Laura Harrington,4.16,Data Science,Bangalore,Not Offered,Unknown,Happy
+STU1507,Krista Odom,6.74,Devops,Pune,Offered,Negative,Nervous
+STU1622,Shawn Ross,5.5,Testing,Chennai,Not Offered,Negative,Excited
+STU1441,John Turner,5.49,Business Analyst,Pune,Not Offered,Negative,Happy
+STU1281,Thomas Hernandez,5.55,Business Analyst,Delhi,Not Offered,Negative,Confident
+STU1407,Holly King,4.24,Testing,Hyderabad,Pending,Positive,Disappointed
+STU1187,Tammy Jackson,4.9,Unknown,Delhi,Not Offered,Neutral,Nervous
+STU1442,Sean Castillo,6.07,Devops,Hyderabad,Pending,Positive,Disappointed
+STU1634,Jessica Lopez,3.83,Networking,Chennai,Offered,Negative,Nervous
+STU1893,Brian Combs,5.56,Business Analyst,Chennai,Not Offered,Neutral,Confident
+STU1092,Angie Pitts,7.37,Ai/Ml,Remote,Offered,Negative,Happy
+STU1410,Tim Donovan,8.25,Ai/Ml,Bangalore,Not Offered,Positive,Nervous
+STU1651,Monica Reid,7.11,Data Science,Unknown,Not Offered,Positive,Excited
+STU1707,Mr. Christopher Lewis Phd,6.04,Ai/Ml,Pune,Pending,Neutral,Confident
+STU1574,Julian Jones,4.47,Ai/Ml,Delhi,Unknown,Positive,Unknown
+STU1503,Shelby Cunningham,5.75,Testing,Chennai,Offered,Neutral,Excited
+STU1686,Jonathan Marsh,5.46,Testing,Bangalore,Unknown,Negative,Happy
+STU1475,Larry Watkins,7.42,Unknown,Pune,Not Offered,Positive,Nervous
+STU1924,Jodi Kelley,7.4,Ai/Ml,Remote,Pending,Positive,Disappointed
+STU1557,Robert Barton,5.81,Networking,Delhi,Offered,Negative,Disappointed
+STU1130,Kristen Carlson,6.5,Unknown,Unknown,Pending,Positive,Disappointed
+STU1562,Dana Ortiz,5.25,Unknown,Pune,Pending,Neutral,Disappointed
+STU1197,Jeffery Guerrero,6.4,Data Science,Remote,Unknown,Neutral,Excited
+STU1215,Lindsey Bsuh,7.82,Testing,Delhi,Pending,Neutral,Excited
+STU1858,Christopher Smith,4.76,Software,Chennai,Offered,Negative,Confident
+STU1915,George Gibson,6.63,Testing,Bangalore,Pending,Negative,Unknown
+STU1481,Kevin Luna,5.53,Devops,Hyderabad,Offered,Positive,Confident
+STU1575,Dawn Small,8.3,Ai/Ml,Pune,Offered,Neutral,Excited
+STU1471,Ethan Lee,8.15,Devops,Chennai,Pending,Neutral,Excited
+STU1440,Heidi Morgan,6.94,Networking,Chennai,Pending,Neutral,Happy
+STU1681,Gary Rodriguez,3.7,Devops,Chennai,Pending,Negative,Unknown
+STU1759,Dylan Chambers,4.88,Business Analyst,Pune,Offered,Neutral,Excited
+STU1257,Timothy Williams,6.37,Devops,Delhi,Offered,Negative,Nervous
+STU1763,Denises Mith,5.39,Networking,Pune,Not Offered,Neutral,Unknown
+STU1428,Christian Harrison,4.02,Data Science,Pune,Not Offered,Positive,Happy
+STU1781,Matthew Mcdaniel,6.87,Testing,Bangalore,Offered,Negative,Disappointed
+STU1976,James Vazquez,5.94,Testing,Pune,Not Offered,Neutral,Confident
+STU1497,Lisa Fisher,4.16,Ai/Ml,Remote,Pending,Neutral,Nervous
+STU1635,Matthew Robinson,6.5,Devops,Chennai,Not Offered,Positive,Disappointed
+STU1490,Sanrda Gross,4.33,Business Analyst,Delhi,Not Offered,Neutral,Nervous
+STU1665,Jason Sutton,4.2,Ai/Ml,Hyderabad,Offered,Neutral,Confident
+STU1076,William Miller,7.72,Data Science,Bangalore,Not Offered,Neutral,Nervous
+STU1552,Kristina Burns,6.69,Networking,Delhi,Pending,Neutral,Confident
+STU1897,Laura Richardson,4.27,Testing,Unknown,Offered,Positive,Excited
+STU1904,Kimberly Merritt,5.68,Networking,Delhi,Offered,Negative,Excited
+STU1065,Taylor Reid,6.33,Devops,Hyderabad,Offered,Negative,Nervous
+STU1939,Ricky Williams,6.38,Business Analyst,Hyderabad,Pending,Negative,Happy
+STU1206,Chris Woods,6.8,Networking,Hyderabad,Offered,Neutral,Disappointed
+STU1712,Cynthia Wilson,8.35,Networking,Chennai,Pending,Neutral,Confident
+STU1077,Caleb Hughse,7.51,Ai/Ml,Bangalore,Offered,Positive,Excited
+STU1884,Susan Fleming,3.03,Data Science,Bangalore,Pending,Negative,Disappointed
+STU1058,Tim Shaw,5.51,Ai/Ml,Chennai,Offered,Unknown,Confident
+STU1762,Michael Matrin,6.17,Data Science,Pune,Offered,Positive,Confident
+STU1424,Darren Jackson,7.45,Testing,Bangalore,Pending,Neutral,Nervous
+STU1377,Brittany Bernard,4.47,Data Science,Bangalore,Offered,Positive,Nervous
+STU1480,Cheyenn Esoto,4.42,Ai/Ml,Pune,Pending,Negative,Disappointed
+STU1631,Joseph Cunningham,5.51,Testing,Bangalore,Not Offered,Negative,Nervous
+STU1984,Cody Miranda,5.1,Testing,Pune,Pending,Positive,Excited
+STU1319,Amanda Atkinson,3.61,Testing,Bangalore,Not Offered,Positive,Happy
+STU1412,Brandon Hunter,7.11,Data Science,Bangalore,Pending,Neutral,Unknown
+STU1141,Jessica Omore,6.04,Testing,Pune,Pending,Negative,Nervous
+STU1088,Michael Kennedy,5.3,Networking,Remote,Pending,Positive,Confident
+STU1647,Debra Dunn,7.69,Software,Bangalore,Pending,Neutral,Unknown
+STU1712,Jasmine Richards,5.52,Business Analyst,Delhi,Offered,Neutral,Happy
+STU1712,Mary Romero,6.94,Software,Chennai,Pending,Positive,Happy
+STU1323,Eric Brady,6.38,Data Science,Delhi,Not Offered,Positive,Happy
+STU1766,Jonathan Boyer,6.45,Data Science,Bangalore,Unknown,Neutral,Nervous
+STU1321,Maria Poole,7.6,Networking,Delhi,Pending,Positive,Confident
+STU1060,Dominique Norman,4.46,Testing,Chennai,Offered,Neutral,Nervous
+STU1486,Jocelyn Edwards,6.51,Business Analyst,Pune,Pending,Neutral,Happy
+STU1861,Ryan King,6.56,Software,Remote,Pending,Positive,Happy
+STU1836,Ewdard Davis,3.18,Ai/Ml,Pune,Offered,Negative,Confident
+STU1712,Nichole Wrigth,4.28,Devops,Remote,Offered,Positive,Disappointed
+STU1768,Joseph Taylor,3.36,Software,Unknown,Not Offered,Neutral,Confident
+STU1433,Samuel Wood,6.51,Testing,Hyderabad,Pending,Positive,Excited
+STU1301,Ryan Mitchell,4.25,Data Science,Bangalore,Offered,Neutral,Happy
+STU1996,Joes Clark,7.73,Testing,Pune,Not Offered,Negative,Unknown
+STU1296,Steven Allen Jr.,8.0,Testing,Remote,Pending,Negative,Disappointed
+STU1315,Tracy Williams,4.75,Software,Remote,Unknown,Neutral,Excited
+STU1949,Jessica Cooper,5.24,Software,Delhi,Offered,Negative,Nervous
+STU1086,Waletr Smith,6.96,Testing,Delhi,Not Offered,Negative,Disappointed
+STU1109,Robert Mccormick,7.58,Networking,Delhi,Pending,Positive,Confident
+STU1360,Chelesa Hernandez,8.35,Devops,Chennai,Not Offered,Neutral,Confident
+STU1645,Whitnye Thompson,5.47,Unknown,Pune,Offered,Negative,Nervous
+STU1016,Kathleen Fuller,5.21,Unknown,Bangalore,Pending,Negative,Nervous
+STU1493,Brittany Delgado,6.0,Ai/Ml,Remote,Offered,Positive,Disappointed
+STU1815,Kenneth Edwards,7.52,Devops,Remote,Not Offered,Unknown,Unknown
+STU1193,William Smith,3.08,Data Science,Pune,Pending,Positive,Happy
+STU1628,Tammy Watkins,6.14,Software,Delhi,Pending,Positive,Excited
+STU1867,Amanda Riley,3.25,Ai/Ml,Chennai,Not Offered,Negative,Happy
+STU1842,Michael Fowler,7.15,Business Analyst,Remote,Pending,Positive,Excited
+STU1878,Gloria Cruz,6.69,Business Analyst,Unknown,Pending,Neutral,Confident
+STU1401,Alison Anderson,4.73,Data Science,Pune,Pending,Positive,Disappointed
+STU1806,Frank Beck,3.48,Networking,Pune,Not Offered,Positive,Disappointed
+STU1539,Janet Nelson Md,7.25,Business Analyst,Remote,Pending,Positive,Nervous
+STU1438,Jonathan Flores,7.56,Business Analyst,Bangalore,Pending,Negative,Excited
+STU1140,Edward Carroll,6.8,Testing,Remote,Pending,Neutral,Disappointed
+STU1198,Michael Swanson,7.0,Networking,Chennai,Pending,Negative,Happy
+STU1889,Amanda Henry,7.0,Software,Delhi,Pending,Positive,Confident
+STU1467,Frank Green,7.66,Software,Delhi,Pending,Positive,Happy
+STU1087,Andera Davis,4.79,Devops,Unknown,Pending,Positive,Excited
+STU1265,Beckys Mith,5.28,Data Science,Delhi,Offered,Neutral,Disappointed
+STU1262,Kyle Williams,4.71,Testing,Delhi,Pending,Positive,Happy
+STU1222,Matthew Carter,6.56,Devops,Pune,Pending,Neutral,Disappointed
+STU1755,Kimberly Hogan,5.04,Business Analyst,Hyderabad,Not Offered,Positive,Disappointed
+STU1259,Jessica Clark,3.03,Ai/Ml,Bangalore,Pending,Negative,Disappointed
+STU1003,Samantha Williasm,5.78,Software,Delhi,Offered,Negative,Confident
+STU1354,Thomas Morris,6.9,Business Analyst,Delhi,Not Offered,Neutral,Excited
+STU1489,Michael Lopez,7.43,Data Science,Chennai,Offered,Unknown,Excited
+STU1615,Robert Burnett,3.47,Networking,Chennai,Not Offered,Negative,Confident
+STU1473,Anthonym Oore,4.77,Testing,Unknown,Not Offered,Negative,Unknown
+STU1661,Cody Fitgzerald,3.48,Networking,Unknown,Not Offered,Positive,Confident
+STU1139,Sarah Hughes,5.5,Software,Chennai,Not Offered,Positive,Disappointed
+STU1067,Maureen Montgomery,7.0,Software,Chennai,Not Offered,Positive,Nervous
+STU1515,Felicia Mahnoey,5.13,Software,Remote,Pending,Positive,Unknown
+STU1342,Danielle Smith,6.52,Ai/Ml,Chennai,Offered,Negative,Disappointed
+STU1056,Philip Hays,4.74,Testing,Bangalore,Pending,Negative,Nervous
+STU1304,Kimberly Williams,3.89,Ai/Ml,Remote,Pending,Positive,Disappointed
+STU1745,Robin Hernandez,6.61,Devops,Hyderabad,Offered,Positive,Confident
+STU1885,Tamara Robbins,4.52,Testing,Bangalore,Pending,Negative,Nervous
+STU1051,Ealine Blair,3.34,Testing,Chennai,Offered,Negative,Disappointed
+STU1513,Megan Grant,3.14,Testing,Delhi,Offered,Negative,Confident
+STU1465,Breanna Juarez,5.27,Networking,Delhi,Pending,Positive,Disappointed
+STU1530,Jasmin Walsh,6.48,Data Science,Hyderabad,Pending,Positive,Disappointed
+STU1780,Judy James,4.09,Data Science,Hyderabad,Pending,Positive,Nervous
+STU1305,Ashley Fernandez,3.24,Testing,Remote,Pending,Positive,Disappointed
+STU1824,Vanessa Cunningham Md,8.04,Unknown,Bangalore,Not Offered,Neutral,Nervous
+STU1434,Darren Cox,8.27,Networking,Unknown,Not Offered,Negative,Confident
+STU1537,Monica Henr Y,4.42,Business Analyst,Remote,Pending,Negative,Confident
+STU1695,Tammy Garcia,6.34,Networking,Bangalore,Offered,Positive,Nervous
+STU1357,Sarah Wallace,4.98,Business Analyst,Hyderabad,Not Offered,Negative,Excited
+STU1186,Luisl Ittle,8.49,Networking,Bangalore,Not Offered,Negative,Disappointed
+STU1555,Thomas Turner,8.05,Unknown,Unknown,Pending,Positive,Nervous
+STU1129,Dustin Martinez,7.67,Ai/Ml,Unknown,Offered,Neutral,Nervous
+STU1359,Jeffery Warren,5.89,Ai/Ml,Pune,Pending,Positive,Excited
+STU1244,Renee Orozco,6.48,Business Analyst,Remote,Not Offered,Neutral,Confident
+STU1782,Amanda Campbell,8.01,Devops,Pune,Not Offered,Positive,Happy
+STU1390,Jason Bruns,5.21,Software,Chennai,Offered,Positive,Nervous
+STU1720,Patty Scott,6.35,Software,Bangalore,Not Offered,Neutral,Excited
+STU1371,Dustin Reed,7.0,Business Analyst,Hyderabad,Pending,Neutral,Disappointed
+STU1582,Gregory Hardy,6.49,Devops,Hyderabad,Offered,Negative,Disappointed
+STU1158,Beth Trevino,3.41,Software,Pune,Not Offered,Negative,Confident
+STU1765,Anna Gentry,7.91,Ai/Ml,Delhi,Offered,Positive,Happy
+STU1965,Jeffrey Mcfarland,3.71,Business Analyst,Pune,Not Offered,Negative,Happy
+STU1484,David Weaver,3.76,Devops,Bangalore,Offered,Negative,Excited
+STU1146,Douglas Owens,7.58,Unknown,Bangalore,Not Offered,Positive,Nervous
+STU1717,William Miller,5.28,Data Science,Delhi,Pending,Negative,Happy
+STU1790,Claudia Pugh,5.05,Testing,Bangalore,Offered,Neutral,Disappointed
+STU1394,Cynthia Molina,5.93,Devops,Delhi,Not Offered,Neutral,Happy
+STU1826,Caleb Kim,6.85,Devops,Delhi,Not Offered,Negative,Confident
+STU1712,Julia Zimmerman,4.77,Devops,Chennai,Offered,Negative,Confident
+STU1843,George Garcia,4.62,Data Science,Remote,Offered,Positive,Excited
+STU1576,Nathan Cohen,6.86,Data Science,Bangalore,Offered,Negative,Nervous
+STU1837,Robert Carter,7.76,Devops,Remote,Pending,Unknown,Excited
+STU1899,Katherine Rivera,7.85,Software,Remote,Not Offered,Positive,Confident
+STU1680,Ralph Patterson,6.66,Unknown,Bangalore,Not Offered,Neutral,Nervous
+STU1588,A Ndrew Winters,7.85,Testing,Bangalore,Not Offered,Positive,Nervous
+STU1290,Dawn Hunter,6.55,Software,Bangalore,Pending,Neutral,Disappointed
+STU1411,Michele Mitchell,8.2,Software,Hyderabad,Not Offered,Negative,Nervous
+STU1862,Zachary Castillo,5.53,Testing,Chennai,Offered,Positive,Happy
+STU1630,Richard West,7.76,Ai/Ml,Hyderabad,Not Offered,Positive,Confident
+STU1213,Lindsay Sanders,3.18,Testing,Remote,Offered,Positive,Nervous
+STU1865,Shawn Miller,5.38,Software,Pune,Pending,Positive,Confident
+STU1358,Carrie Moran,6.37,Software,Chennai,Unknown,Neutral,Disappointed
+STU1180,Martin Mccormick,8.46,Software,Pune,Offered,Unknown,Excited
+STU1380,Kristen Pacheco,5.74,Business Analyst,Pune,Not Offered,Neutral,Disappointed
+STU1873,Jerry Ortega,6.04,Business Analyst,Bangalore,Offered,Positive,Happy
+STU1135,Steven Clark,3.16,Ai/Ml,Hyderabad,Offered,Neutral,Excited
+STU1176,Gregory Colon,5.85,Business Analyst,Pune,Pending,Neutral,Happy
+STU1712,Tiffany Marshall,3.42,Unknown,Pune,Not Offered,Neutral,Excited
+STU1504,Daniel Hays,7.61,Testing,Delhi,Pending,Negative,Disappointed
+STU1559,Rhonda Boyer,6.05,Networking,Hyderabad,Offered,Positive,Nervous
+STU1596,Shawn Boyle,6.53,Devops,Bangalore,Offered,Negative,Confident
+STU1039,Jackson Tyler,6.0,Devops,Delhi,Pending,Neutral,Excited
+STU1340,Jordan Medina,6.31,Networking,Bangalore,Pending,Unknown,Nervous
+STU1002,Wand Aburke,6.25,Software,Chennai,Offered,Positive,Excited
+STU1451,April Garcia,5.33,Networking,Bangalore,Offered,Neutral,Nervous
+STU1823,Zachary Salazar,6.33,Testing,Delhi,Not Offered,Neutral,Confident
+STU1817,April Dillon,7.54,Data Science,Remote,Not Offered,Positive,Disappointed
+STU1068,Julia Walsh,3.89,Networking,Delhi,Pending,Neutral,Confident
+STU1208,Michelle Briggs,8.46,Testing,Chennai,Pending,Neutral,Nervous
+STU1712,Michael Hess,6.23,Software,Hyderabad,Offered,Positive,Happy
+STU1420,Thomas Patton,7.85,Data Science,Chennai,Not Offered,Neutral,Excited
+STU1253,Matthew Watson,7.77,Devops,Chennai,Unknown,Negative,Nervous
+STU1846,Robert Rbooks Dds,4.82,Devops,Bangalore,Offered,Positive,Nervous
+STU1339,Olivia Hartman,3.56,Unknown,Remote,Not Offered,Neutral,Disappointed
+STU1409,David Mclaughlin,3.67,Devops,Delhi,Not Offered,Neutral,Nervous
+STU1111,Lori Haynes,5.96,Devops,Delhi,Pending,Positive,Disappointed
+STU1712,Brandon Spears,3.53,Business Analyst,Bangalore,Not Offered,Neutral,Nervous
+STU1544,Chelsea Davenport,4.65,Ai/Ml,Remote,Offered,Positive,Nervous
+STU1073,George Daugherty,8.09,Data Science,Bangalore,Offered,Neutral,Happy
+STU1047,Nichloas Frost,5.24,Networking,Bangalore,Not Offered,Unknown,Excited
+STU1638,Robert Cole,3.51,Data Science,Delhi,Not Offered,Negative,Nervous
+STU1096,Andera Walker,6.0,Ai/Ml,Chennai,Not Offered,Neutral,Confident
+STU1737,Autunm Harvey,6.58,Business Analyst,Chennai,Pending,Positive,Disappointed
+STU1106,Joseph Collins,4.76,Business Analyst,Chennai,Offered,Positive,Unknown
+STU1595,Manuel Figueroa,3.57,Testing,Hyderabad,Offered,Neutral,Excited
+STU1017,Nicole Ware,4.17,Networking,Pune,Pending,Neutral,Excited
+STU1712,Nicole Miller,3.56,Business Analyst,Remote,Not Offered,Negative,Confident
+STU1988,Ryan Fostre,6.55,Testing,Pune,Not Offered,Negative,Confident
+STU1322,Michael Murray Md,6.16,Devops,Bangalore,Not Offered,Neutral,Happy
+STU1382,Robert Williams,6.2,Software,Chennai,Not Offered,Neutral,Confident
+STU1365,Patrick Hoffman,6.49,Business Analyst,Hyderabad,Offered,Negative,Nervous
+STU1510,Ryan Williams,4.74,Software,Chennai,Offered,Neutral,Disappointed

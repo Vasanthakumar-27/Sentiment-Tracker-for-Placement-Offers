@@ -1,0 +1,130 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                  PLACEMENT SENTIMENT TRACKER                              ║
+║              Dual Visualization System - Quick Reference                 ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 🚀 LAUNCH COMMAND                                                       │
+├─────────────────────────────────────────────────────────────────────────┤
+│  python -m streamlit run app/main_dashboard.py                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 📊 VISUALIZATION OPTIONS                                                │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  1️⃣  PYTHON (PLOTLY) - Interactive Web Charts                          │
+│     ├─ Location: "Custom Visualization" tab                            │
+│     ├─ Features: Real-time interaction, zoom, filter                   │
+│     ├─ Charts: 10+ types (Scatter, Bar, Pie, Box, etc.)               │
+│     ├─ Export: HTML, PNG, SVG                                          │
+│     └─ Best For: Data exploration & analysis                           │
+│                                                                         │
+│  2️⃣  R (GGPLOT2) - Static Publication-Quality PNGs                     │
+│     ├─ Location: "R Visualizations" tab                                │
+│     ├─ Features: Professional styling, high resolution                 │
+│     ├─ Charts: 6 pre-configured essential charts                       │
+│     ├─ Export: PNG (300 DPI), ZIP bulk download                        │
+│     └─ Best For: Reports, presentations, publications                  │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 🎯 WHEN TO USE EACH                                                     │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  USE PYTHON IF YOU NEED:                                               │
+│  ✓ Interactive exploration                                             │
+│  ✓ Real-time data filtering                                            │
+│  ✓ Custom chart configurations                                         │
+│  ✓ Quick prototyping                                                   │
+│  ✓ Web-based sharing                                                   │
+│                                                                         │
+│  USE R IF YOU NEED:                                                    │
+│  ✓ Print-quality graphics                                              │
+│  ✓ Consistent professional styling                                     │
+│  ✓ Batch export multiple charts                                        │
+│  ✓ Report/presentation graphics                                        │
+│  ✓ Academic publication figures                                        │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 📁 OUTPUT LOCATIONS                                                     │
+├─────────────────────────────────────────────────────────────────────────┤
+│  Python Charts: Downloaded via browser (user selects location)         │
+│  R Charts:      app/r_output/*.png                                     │
+│  R Stats:       app/r_output/summary_stats.txt                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 🔧 SETUP REQUIREMENTS                                                   │
+├─────────────────────────────────────────────────────────────────────────┤
+│  Python:  ✅ READY (Streamlit 1.51.0 installed)                        │
+│  R:       ⚠️  OPTIONAL (Required only for R Visualizations tab)        │
+│                                                                         │
+│  To enable R: Download from https://cran.r-project.org/               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 📊 R CHART CATALOG (Auto-Generated)                                    │
+├─────────────────────────────────────────────────────────────────────────┤
+│  1. ctc_by_offer_status.png    - Box plot with data points            │
+│  2. sentiment_distribution.png  - Pie chart with percentages           │
+│  3. top_job_domains.png         - Top 10 domains bar chart             │
+│  4. ctc_by_sentiment.png        - Violin plot with quartiles           │
+│  5. offer_status_summary.png    - Status distribution bars             │
+│  6. ctc_distribution.png        - Histogram with density curve         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ ⚡ QUICK WORKFLOW                                                       │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                         │
+│  STEP 1: Launch dashboard                                              │
+│          → python -m streamlit run app/main_dashboard.py               │
+│                                                                         │
+│  STEP 2: Choose visualization method                                   │
+│          → Python: Go to "Custom Visualization" tab                    │
+│          → R: Go to "R Visualizations" tab                             │
+│                                                                         │
+│  STEP 3: Create/Generate charts                                        │
+│          → Python: Select options and create                           │
+│          → R: Click "Generate R Visualizations" button                 │
+│                                                                         │
+│  STEP 4: Export results                                                │
+│          → Python: Individual download buttons                         │
+│          → R: Download PNGs individually or as ZIP                     │
+│                                                                         │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 📚 DOCUMENTATION FILES                                                  │
+├─────────────────────────────────────────────────────────────────────────┤
+│  VISUALIZATION_GUIDE.md      - Comprehensive user guide                │
+│  IMPLEMENTATION_SUMMARY.md   - Technical implementation details        │
+│  app/requirements.txt        - Python dependencies                     │
+│  app/visualize.R            - R visualization script                   │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│ 🐛 TROUBLESHOOTING                                                      │
+├─────────────────────────────────────────────────────────────────────────┤
+│  "R not found" error:                                                  │
+│    → Install R from https://cran.r-project.org/                       │
+│    → Add to PATH or dashboard will auto-detect                        │
+│                                                                         │
+│  "Module not found" error:                                             │
+│    → Activate venv: .\.venv\Scripts\activate                          │
+│    → Install: pip install -r app/requirements.txt                     │
+│                                                                         │
+│  "Data file not found":                                                │
+│    → Ensure: data/placement_cleaned_for_R.csv exists                  │
+│    → Run: python utils/clean_data.py                                  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════╗
+║  🎉 READY TO USE!                                                         ║
+║  Your dashboard now supports BOTH Python and R visualizations            ║
+║  Choose based on your needs - exploration or publication!                ║
+╚═══════════════════════════════════════════════════════════════════════════╝
